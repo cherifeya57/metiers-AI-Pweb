@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IA et métiers du futur</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="titre">
+            <h1>IA et métiers du futur</h1>
+            <p>Découvrez comment l'intelligence artificielle transforme le monde du travail.</p>
+        </div>
+
+        <img src="AI.webp" alt="Un robot travaillant avec des employés dans un bureau">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="menaces.html">Métiers menacés</a></li>
+            <li><a href="transformes.html">Métiers transformés</a></li>
+            <li><a href="emergents.html">Nouveaux métiers</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>L'intelligence artificielle et l'avenir du travail</h2>
+
+        <article>
+            <p>
+                L'intelligence artificielle transforme progressivement
+                le monde professionnel. Elle permet d'<strong>automatiser</strong> certaines
+                tâches, d'aider les travailleurs à prendre des décisions
+                et de créer de nouvelles opportunités professionnelles.
+            </p>
+
+            <p>
+                Certains métiers risquent de <mark>disparaître</mark>, d'autres
+                <mark>évoluent</mark> grâce à l'intelligence artificielle, tandis que
+                de <mark>nouvelles professions</mark> apparaissent.
+                Ce site présente ces trois catégories de métiers.
+            </p>
+        </article>
+    </section>
+
+    <section>
+        <h2>Les trois catégories de métiers</h2>
+
+        <table>
+            <caption>L'impact de l'intelligence artificielle sur les métiers</caption>
+
+            <thead>
+                <tr>
+                    <th>Catégorie</th>
+                    <th>Description</th>
+                    <th>Plus de détails</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Métiers menacés</td>
+                    <td>Les métiers qui risquent de disparaître à cause de l'IA.</td>
+                    <td><a class="bouton" href="menaces.html">Découvrir</a></td>
+                </tr>
+
+                <tr>
+                    <td>Métiers transformés</td>
+                    <td>Les métiers qui évoluent grâce aux technologies de l'IA.</td>
+                    <td><a class="bouton" href="transformes.html">Découvrir</a></td>
+                </tr>
+
+                <tr>
+                    <td>Nouveaux métiers</td>
+                    <td>Les nouvelles professions créées par le développement de l'IA.</td>
+                    <td><a class="bouton" href="emergents.html">Découvrir</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="sondage">
+        <h2>Votre métier face à l'IA</h2>
+
+        <p>Répondez à ce petit sondage pour savoir comment l'IA peut toucher votre métier.</p>
+
+        <form action="#" method="get">
+
+            <fieldset>
+                <legend>Votre métier</legend>
+
+                <label for="metier">Votre métier (ou celui que vous étudiez) :</label>
+                <input type="text" id="metier" name="metier" list="liste-metiers" placeholder="Commencez à écrire..." required>
+                <datalist id="liste-metiers">
+                    <option value="Développeur web">
+                    <option value="Comptable">
+                    <option value="Enseignant">
+                    <option value="Agent de centre d'appels">
+                </datalist>
+
+                <label for="categorie">Selon vous, votre métier est :</label>
+                <select id="categorie" name="categorie">
+                    <option value="menace">Menacé par l'IA</option>
+                    <option value="transforme" selected>Transformé par l'IA</option>
+                    <option value="emergent">Un nouveau métier lié à l'IA</option>
+                </select>
+
+                <p>Avez-vous peur que l'IA remplace votre métier ?</p>
+                <div class="choix">
+                    <input type="radio" id="oui" name="peur" value="oui">
+                    <label for="oui">Oui</label>
+
+                    <input type="radio" id="non" name="peur" value="non">
+                    <label for="non">Non</label>
+
+                    <input type="radio" id="peutetre" name="peur" value="peut-etre" checked>
+                    <label for="peutetre">Peut-être</label>
+                </div>
+
+                <label for="delai">Dans combien de temps l'IA changera-t-elle votre métier ?</label>
+                <select id="delai" name="delai">
+                    <option value="moins5">Moins de 5 ans</option>
+                    <option value="5a10">Entre 5 et 10 ans</option>
+                    <option value="plus10">Plus de 10 ans</option>
+                    <option value="jamais">Jamais</option>
+                </select>
+            </fieldset>
+
+            <input type="submit" value="Envoyer mes réponses">
+
+        </form>
+    </section>
+
+    <footer>
+        <h2>Pour en savoir plus sur l'intelligence artificielle</h2>
+
+        <p>
+            <a href="https://www.ibm.com/topics/artificial-intelligence" target="_blank">
+                IBM - Intelligence artificielle
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.weforum.org/" target="_blank">
+                Forum économique mondial
+            </a>
+        </p>
+
+        <p>© 2026 - IA et métiers du futur · Projet de Programmation Web 1 réalisé par Dhaker Ben Jemaa et Eya Cherif</p>
+    </footer>
+
+</body>
+</html>
